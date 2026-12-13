@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+</head>
+<body>
+    <form th:action="@{/network/signin}" method="post">
+        <input type="text" name="name" placeholder="Nombre">
+        <button type="submit">Entrar</button>
+    </form>
+
+    <form th:action="@{/network/language}" method="post">
+        <select name="language">
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+        </select>
+        <button type="submit">Cambiar idioma</button>
+    </form>
+
+    <p style="color: red" th:text="${message}"></p>
+</body>
+</html>
